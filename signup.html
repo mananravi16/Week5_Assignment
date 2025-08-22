@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav>
+            <ul>
+                <li><a href="home.html"><img src="logo.jpg"></a></li>
+                <li><span>Zango Food Delivery!</span></li>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Signup</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <section>
+            <div class="tagline">
+                <marquee>
+                    <p>
+                        Fresh, fast, and just the way you like it — explore restaurants near you and order in seconds.
+                    </p>
+                </marquee>
+            </div>
+            <div class="aside">
+                <aside>
+                    <div class="side1">
+                        <p>This is the website purely build for the food deliverig purpose.
+                        </p>
+                    </div>
+                    <div class="side2">
+                        <p>
+                            -Owner of website
+                        </p>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="about">
+                <p>
+                    Welcome to <strong>Food Delivery</strong>, your go-to food delivery platform. Whether you're craving
+                    crispy fries, spicy noodles, or a healthy salad, we've got you covered. We partner with the best
+                    local
+                    restaurants to bring you amazing meals — fast, fresh, and hassle-free.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="pageheading">
+                <h3>SignUp</h3>
+            </div>
+        </section>
+
+        <section>
+            <div class="form">
+                <fieldset>
+                    <legend for="sform" style="background-color: aliceblue;">Signup form</legend>
+                    <form class="signupform" id="sform" action="home.html" validate>
+                        <div class="full_name">
+                            <legend for="full_name">Full Name</legend>
+                            <input id="full_name" name="full_name" type="text" placeholder="John Martin" required
+                                title="Field is required">
+                        </div>
+                        <div class="mobile">
+                            <legend for="mobile">Mobile No.</legend>
+                            <input id="mobile" name="mobile" type="tel" pattern="+/?{1}[0-9]{1-4}[0-9]{6-12}"
+                                placeholder="+919876543210" required title="Field is required">
+                        </div>
+                        <div class="email_id">
+                            <legend for="email_id">Email</legend>
+                            <input id="email_id" name="email_id" type="email" placeholder="abc@gmail.com" required
+                                title="Field is required">
+                        </div>
+                        <div class="password">
+                            <legend for="password">Password</legend>
+                            <input id="password" name="password" type="password" title="Minimum 8 characters" required
+                                title="Field is required">
+                        </div>
+                        <div class="gender">
+                            <legend for="gender">Gender</legend>
+                            <input id="gender" name="gender" type="radio" value="Male" required
+                                title="Field is required">Male
+                            <input id="gender" name="gender" type="radio" value="Female" required
+                                title="Field is required">Female
+                            <input id="gender" name="gender" type="radio" value="Others" required
+                                title="Field is required">Others
+                        </div>
+                        <div class="food">
+                            <legend for="food">Food Preferences</legend>
+                            <input id="food" name="chinese" type="checkbox" value="Chinese">Chinese
+                            <input id="food" name="mexican" type="checkbox" value="Mexican">Mexican
+                            <input id="food" name="italian" type="checkbox" value="Italian">Italian
+                            <input id="food" name="northindian" type="checkbox" value="North Indian">North Indian
+                        </div>
+                        <div class="city">
+                            <legend for="city">Select City</legend>
+                        </div>
+                        <select id="city" required title="Field is required">
+                            <option value="">None</option>
+                            <option value="Kanpur">Kanpur</option>
+                            <option value="Gurgaon">Gurgaon</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Mumbai">Mumbai</option>
+                            <option value="Kolkata">Kolkata</option>
+
+                        </select>
+
+                        <div class="button"><input type="submit" value="Sign Up" id="s_submit" class="btton"></div>
+                        <div>
+                            <p><a href="login.html">Already a user? Login.</a></p>
+                        </div>
+                    </form>
+                </fieldset>
+            </div>
+        </section>
+
+
+        <section>
+            <div class="carouselhead">
+                <h2>
+                    Inspiration for your first order-:
+                </h2>
+            </div>
+            <div class="carousel">
+                <div class="carouselbody1">
+                    <img src="pizza.jpg" alt="pizza">
+                    <a href="https://www.zomato.com/kanpur/delivery?dishv2_id=11737&category=1">
+                        <p>Farmhouse Pizza</p>
+                    </a>
+                </div>
+
+                <div class="carouselbody1">
+                    <img src="burger.jpg" alt="pizza" style="padding:5px;border-radius: 60px;">
+                    <a
+                        href="https://www.zomato.com/kanpur/burger-buddy-nandlal-chawraha/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gTWFoYXJhamEgQnVyZ2VyIiwiZGlzaF9pZHMiOlsiNTc5MzciXSwiY3Vpc2luZV9pZHMiOltdfX0%3D">
+                        <p>Maharaja Burger</p>
+                    </a>
+                </div>
+
+                <div class="carouselbody1">
+                    <img src="biryani.jpg" alt="pizza" style="padding:5px;border-radius: 60px;">
+                    <a
+                        href="https://www.zomato.com/kanpur/al-qadri-chamanganj/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gQ2hpY2tlbiBCaXJ5YW5pIiwiZGlzaF9pZHMiOlsiMjg3NDAiXSwiY3Vpc2luZV9pZHMiOltdfX0%3D">
+                        <p> Chicken Biryani</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="carouselhead">
+                <h2>
+                    Famous Outlets:
+                </h2>
+            </div>
+            <div class="carouselbody2">
+                <a href="https://www.dominos.co.in/store-locations/"><img src="Dominoslogo.png" alt="dominos"></a>
+                <a href="https://www.behrouzbiryani.com/"><img src="behrouzbiryanilogo.png" alt="behrouz"></a>
+                <a href="https://mcdelivery.co.in/"><img src="macdonalds.png" alt="macdonalds"></a>
+                <a href="www.barbequenation.com"><img src="barbequenation.jpg" alt="barbequenation"></a>
+                <a href="www.pizzahut.co.in"><img src="pizzahut.jpeg" alt="pizzahut"></a>
+            </div>
+        </section>
+
+        <section>
+            <div class="details">
+                <div class="contact">
+                    <address>
+                        <table>
+                            <thead>
+                                Contacts-:
+                            </thead>
+                            <tbody>
+                                <tr>
+
+                                    <td><a href="tel:9876543210">9876543210</a></td>
+                                </tr>
+                                <tr>
+
+                                    <td><a href="mailto:zangodelivery@gmail.com">zangodelivery@gmail.com</a></td>
+                                </tr>
+                                <tr>
+
+                                    <td><a href="https:/googlemaps.com">DLF, Gurgaon</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </address>
+                </div>
+
+                <div class="others">
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>
+                                    Others:
+                                </td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <a href="home.html">About</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="home.html">Careers</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="home.html">Services</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="socialmedia">
+                    <table>
+                        <thead>
+                            <tr>
+                                <td colspan="3">Connect with us on:</td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><a href="www.instagram.com"><img src="instagram.jpeg" alt=""></a></td>
+                                <td><a href="www.facebook.com"><img src="facebook.webp" alt=""></a></td>
+                                <td><a href="www.x.com"><img src="x.jpeg" alt=""></a></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="basefooter">
+            <p>
+                &copy Delicious Meals Delivered to Your Doorstep!
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

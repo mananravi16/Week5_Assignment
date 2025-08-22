@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+}
+
+body {
+    background-color: rgb(222, 185, 185);
+}
+
+.header nav ul {
+    background-color: rgb(168, 110, 110);
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    height: 40px;
+    align-items: center;
+
+
+}
+
+.header nav ul li a {
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: none;
+
+}
+
+
+.header nav ul li img {
+    width: 40px;
+    height: 40px;
+    border-radius: 60px;
+    justify-content: left;
+    padding: 2px;
+    margin: 2px;
+}
+
+
+nav ul li a:hover {
+    color: darkred;
+    cursor: pointer;
+}
+
+nav li span:hover {
+    cursor: not-allowed;
+}
+
+nav li span {
+    background-color: rgba(139, 0, 0, 0.489);
+    color: white;
+    padding: 4px;
+    border-radius: 15px;
+
+}
+
+nav li a:active {
+    color: green;
+}
+
+.tagline {
+    background-color: rgb(168, 110, 110);
+    font-size: x-large;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 2px;
+}
+
+.aside {
+
+    float: right;
+    margin: 15px 10px 0 0;
+    box-shadow: inset 2px -1px 5px 0px darkred;
+    height: 100px;
+    padding: 5px;
+    color: darkred;
+}
+
+.side2 {
+    float: right;
+    text-decoration-line: underline;
+
+}
+
+
+.about {
+    width: 40%;
+    margin: 15px 0 0 10px;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    padding: 5px;
+    color: darkred;
+    font-family: cursive;
+
+}
+
+.about::first-letter {
+    font-weight: bold;
+    font-size: larger;
+}
+
+.pageheading {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    background-color: rgb(168, 110, 110);
+    color: white;
+    font-size: larger;
+    text-shadow: 2px 5px 5px darkred;
+}
+
+.carousel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.carouselhead {
+    display: flex;
+    justify-content: left;
+    margin-top: 5px;
+    color: darkred;
+    font-family: cursive;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 1px solid darkred;
+    background-color: rgba(15, 14, 14, 0.16);
+}
+
+.carouselbody1 {
+    display: flex;
+    flex-wrap: wrap;
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    margin: 15px;
+    border-radius: 15px;
+    justify-content: center;
+}
+
+.carouselbody1 img {
+    width: 150px;
+    height: 150px;
+    border-radius: 60px;
+
+}
+
+.carouselbody2 {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(168, 110, 110);
+    justify-content: space-around;
+    margin: 2px 0 2px 0;
+
+
+}
+
+.carouselbody2 img {
+    width: 100px;
+    height: 100px;
+
+}
+
+.details {
+    height: 200px;
+    display: flex;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: space-between;
+}
+
+.contact {
+    margin: 20px;
+}
+
+.contact table a {
+    color: white;
+
+}
+
+.contact table a:hover {
+    background-color: darkred;
+}
+
+.others {
+    margin: 20px;
+}
+
+.others a {
+    color: white;
+}
+
+.others a:hover {
+    background-color: darkred;
+}
+
+.socialmedia {
+    margin: 20px;
+}
+
+.socialmedia img {
+    width: 40px;
+    height: 40px;
+    border-radius: 60px;
+
+}
+
+.basefooter {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    justify-content: center;
+    background-color: rgb(188, 188, 188);
+
+}
+
+.form {
+    background-color: rgba(139, 0, 0, 0.324);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    margin: 20px;
+    border-radius: 10px;
+    color: darkred;
+}
+
+.btton {
+    background-color: darkred;
+
+}
+
+.btton:hover {
+    background-color: white;
+    cursor: grab;
+}
+
+.button {
+    padding-top: 5px;
+}
+
+
+.gridcontainer {
+    display: grid;
+    margin: auto;
+    width: 75vw;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    text-align: center;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.item {
+    background-color: azure;
+    border-radius: 10px;
+    padding: 4px;
+}
+
+.item a {
+    text-decoration: none;
+    background-color: rgba(160, 202, 207, 0.317);
+    border-radius: 5px;
+    padding: 2px;
+
+}
+
+.item a:hover {
+    color: darkred;
+    text-decoration: underline;
+}
+
+.readmore {
+    margin-top: 3px;
+}
+
+.item img {
+    border-radius: 15px;
+}
+
+.item h3 {
+    font-weight: bold;
+    font-family: cursive;
+    color: darkred;
+}
+
+.item p {
+    color: darkred;
+    font-size: small;
+
+}
+
+input:user-valid {
+    border: 3px solid green;
+}
+
+input:user-invalid {
+    border: 3px solid red;
+}
+
+input:required:hover {
+    border: 3px solid blue;
+}
+
+input:focus {
+    background-color: rgb(140, 164, 199);
+    color: white;
+}
